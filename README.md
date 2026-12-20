@@ -43,3 +43,4 @@
 - [Примеры выгрузок](export/) можно открыть в Excel. Чтобы создать свой отчёт, выберите в консоли **7. Экспорт данных → 1. Excel**.
 # farmer-market
 # fermer-market
+# ferma-market
